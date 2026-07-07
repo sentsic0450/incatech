@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="bcdafc94931002103c8f36718bba104b" extends="task" label="INCATech Task" max_length="40" name="x_555051_incatec_0_inca_incident_task" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="To Do" max_length="40" name="to_do_task" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Send The Equipment form to the asset owner" sequence="5" value="send_equipment_asset_owner"/>
+                <element inactive_on_update="false" label="Assign a Laptop" sequence="3" value="assign a laptop"/>
+                <element inactive_on_update="false" label="Reset Laptop to OEM Image" sequence="11" value="reset_laptop"/>
+                <element inactive_on_update="false" label="Create an Asset Management profile" sequence="0" value="create_asset_management_profile"/>
+                <element inactive_on_update="false" label="Assets Return" sequence="7" value="assets_return"/>
+                <element inactive="true" inactive_on_update="true" label="Create an Employee Profile" sequence="0" value="create an employee profile"/>
+                <element inactive_on_update="false" label="Assign a Deskphone" sequence="2" value="assign a deskphone"/>
+                <element inactive_on_update="false" label="Disable VOIP account" sequence="10" value="disable_voip_account"/>
+                <element inactive="true" inactive_on_update="true" label="Checkin Signed Equipment form into IT Sharepoint Library" sequence="0" value="checkin signed equipment form into it sharepoint library"/>
+                <element inactive="true" inactive_on_update="true" label="Send The Equipment for to the asset owner" sequence="0" value="send the equipment for to the asset owner"/>
+                <element inactive_on_update="false" label="Check Out any Assigned Assets" sequence="1" value="check out any assigned assets"/>
+                <element inactive_on_update="false" label="Notify O365 Admin" sequence="13" value="notify_o365_admin"/>
+                <element inactive_on_update="false" label="Checkin Signed Equipment form into Sharepoint" sequence="6" value="checkin_signed_equipment_sharepoint"/>
+                <element inactive_on_update="false" label="Assign a Datawatch FOB" sequence="4" value="assign a datawatch fob"/>
+                <element inactive_on_update="false" label="Close Offboarding Tasks" sequence="12" value="close_offboarding_tasks"/>
+                <element inactive_on_update="false" label="Update Asset Management" sequence="9" value="update_asset_management"/>
+                <element inactive_on_update="false" label="Return FOB" sequence="8" value="return_fob"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Request Task Type" max_length="40" name="type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Offboarding" sequence="1" value="offboarding"/>
+                <element inactive_on_update="false" label="Onboarding" sequence="0" value="onboarding"/>
+            </choice>
+        </element>
+    </element>
+</database>

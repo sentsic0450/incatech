@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="89dafc94931002103c8f36718bba1061" extends="task" label="Request" max_length="40" name="x_555051_incatec_0_inca_request" type="collection">
+        <element choice="1" label="Category" max_length="40" name="category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Software" sequence="20" value="software"/>
+                <element inactive_on_update="false" label="Hardware" sequence="10" value="hardware"/>
+                <element inactive_on_update="false" label="Miscellaneous" sequence="30" value="miscellaneous"/>
+            </choice>
+        </element>
+        <element label="Caller" max_length="32" name="caller_id" reference="sys_user" type="reference"/>
+        <element label="Check if Datawatch FOB assigned" max_length="40" name="datawatch_fob" type="boolean"/>
+        <element label="Check if assets are to be returned" max_length="40" name="assets_return" type="boolean"/>
+        <element choice="1" default="onboarding" label="SubCategory" max_length="40" name="subcategory" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Office 365 E3 License" sequence="5" value="office365_license"/>
+                <element inactive_on_update="false" label="Desk Phone" sequence="1" value="desk_phone"/>
+                <element inactive_on_update="false" label="Other" sequence="9" value="software_other"/>
+                <element inactive_on_update="false" label="User Profile Change" sequence="12" value="user_profile_change"/>
+                <element inactive_on_update="false" label="Adobe Acrobat License" sequence="8" value="adobe_acrobat_license"/>
+                <element inactive_on_update="false" label="Card Reader" sequence="4" value="card_reader"/>
+                <element inactive_on_update="false" label="Laptop" sequence="0" value="laptop"/>
+                <element inactive_on_update="false" label="Offboarding" sequence="11" value="offboarding"/>
+                <element inactive_on_update="false" label="Microsoft Visio License" sequence="7" value="microsoft_visio_license"/>
+                <element inactive_on_update="false" label="Datawatch FOB" sequence="3" value="datawatch_fob"/>
+                <element inactive_on_update="false" label="Microsoft Project License" sequence="6" value="microsoft_project_license"/>
+                <element inactive_on_update="false" label="Headphone" sequence="2" value="headphone"/>
+                <element inactive_on_update="false" label="Onboarding" sequence="10" value="onboarding"/>
+            </choice>
+        </element>
+    </element>
+</database>

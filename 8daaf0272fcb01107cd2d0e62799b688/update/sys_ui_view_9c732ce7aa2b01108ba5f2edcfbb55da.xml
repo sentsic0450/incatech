@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
+    <sys_ui_view action="INSERT_OR_UPDATE">
+        <group/>
+        <hidden>false</hidden>
+        <name>2_custom_portal_approval_x_555051_incatec_0</name>
+        <roles/>
+        <sys_class_name>sys_ui_view</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2022-05-24 18:56:33</sys_created_on>
+        <sys_id>9c732ce7aa2b01108ba5f2edcfbb55da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>2_custom_portal_approval_x_555051_incatec_0</sys_name>
+        <sys_package display_value="INCATech Help Desk Portal" source="x_555051_incatec_0">8daaf0272fcb01107cd2d0e62799b688</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name>sys_ui_view_9c732ce7aa2b01108ba5f2edcfbb55da</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-05-24 18:56:33</sys_updated_on>
+        <title>2_custom_portal_approval_x_555051_incatec_0</title>
+        <user/>
+    </sys_ui_view>
+</record_update>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_m2m_predicate_bundle">
+    <sys_ux_composite_data_m2m_predicate_bundle action="INSERT_OR_UPDATE">
+        <dataset display_value="Custom Portal Catalog Item page - Related Items dataset">64956eff04ef4110e32c0ee6f2ea9361</dataset>
+        <order/>
+        <predicate_bundle display_value="Custom portal - Related items">ac956effaaef4110c6f4cdc6314cc85f</predicate_bundle>
+        <sys_class_name>sys_ux_composite_data_m2m_predicate_bundle</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2022-05-25 23:03:28</sys_created_on>
+        <sys_id>e4956efff1ef411055369e50e3c7ca5f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="INCATech Help Desk Portal" source="x_555051_incatec_0">8daaf0272fcb01107cd2d0e62799b688</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name>sys_ux_composite_data_m2m_predicate_bundle_e4956efff1ef411055369e50e3c7ca5f</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-05-25 23:03:28</sys_updated_on>
+    </sys_ux_composite_data_m2m_predicate_bundle>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_m2m_datasource">
+    <sys_ux_composite_data_m2m_datasource action="INSERT_OR_UPDATE">
+        <dataset display_value="Custom Portal Landing - My Tasks Dataset">58732ce78b2b0110c4b7e9e08c5d77d4</dataset>
+        <datasource display_value="Custom Portal Landing - My Tasks Datasource (Task table)">90732ce7542b01105d2f6920083117d4</datasource>
+        <sys_class_name>sys_ux_composite_data_m2m_datasource</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2022-05-24 18:56:33</sys_created_on>
+        <sys_id>98732ce7422b011041b5dcc57fa314d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="INCATech Help Desk Portal" source="x_555051_incatec_0">8daaf0272fcb01107cd2d0e62799b688</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name>sys_ux_composite_data_m2m_datasource_98732ce7422b011041b5dcc57fa314d3</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-05-24 18:56:33</sys_updated_on>
+    </sys_ux_composite_data_m2m_datasource>
+</record_update>

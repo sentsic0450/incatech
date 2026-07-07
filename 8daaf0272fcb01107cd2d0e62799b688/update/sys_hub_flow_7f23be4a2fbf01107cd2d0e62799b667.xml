@@ -1,0 +1,2598 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description>Onboarding workflow</description>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>inca_onboarding</internal_name>
+        <label_cache>[{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Request Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_555051_incatec_0_inca_request","column_name":"sys_id"},{"name":"51621c9a-1d91-4db2-a78e-26b2a50ab330.__dont_treat_as_error__","label":"11 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"51621c9a-1d91-4db2-a78e-26b2a50ab330.__action_status__","label":"11 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"51621c9a-1d91-4db2-a78e-26b2a50ab330.table_name","label":"11 - Update Record➛Request Table","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"51621c9a-1d91-4db2-a78e-26b2a50ab330.record","label":"11 - Update Record➛Request Record","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"224aa072-6717-455b-8296-3ba640122fda.__dont_treat_as_error__","label":"12 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","visible_in_ui":"false","action_error_output":"true"}},{"name":"224aa072-6717-455b-8296-3ba640122fda.__action_status__","label":"12 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"object","action_error_output":"true"}},{"name":"224aa072-6717-455b-8296-3ba640122fda.table_name","label":"12 - Update Record➛Request Table","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"224aa072-6717-455b-8296-3ba640122fda.record","label":"12 - Update Record➛Request Record","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"82c1ac92-a78b-41c1-a89a-6274d180584a.__dont_treat_as_error__","label":"8 - Look Up Records➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"82c1ac92-a78b-41c1-a89a-6274d180584a.__action_status__","label":"8 - Look Up Records➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"82c1ac92-a78b-41c1-a89a-6274d180584a.Count","label":"8 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"82c1ac92-a78b-41c1-a89a-6274d180584a.Table","label":"8 - Look Up Records➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"82c1ac92-a78b-41c1-a89a-6274d180584a.Records","label":"8 - Look Up Records➛INCATech Task Records","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"records","base_type":"records","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff671966-28d2-436b-9d58-f207eb3b84e8.__dont_treat_as_error__","label":"9 - Wait For Condition➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","visible_in_ui":"false","action_error_output":"true"}},{"name":"ff671966-28d2-436b-9d58-f207eb3b84e8.__action_status__","label":"9 - Wait For Condition➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"object","action_error_output":"true"}},{"name":"ff671966-28d2-436b-9d58-f207eb3b84e8.state","label":"9 - Wait For Condition➛State","reference_display":"State","type":"choice","base_type":"choice","choices":[{"label":"Complete","value":"0","order":0.0},{"label":"Timeout","value":"1","order":1.0}],"attributes":{"uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"choice","uiUniqueId":"2e334039-7a20-4ead-9148-909988f1a7e4"}},{"name":"996e681b-8773-42f3-8393-755d7896d2e5.__dont_treat_as_error__","label":"6 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"996e681b-8773-42f3-8393-755d7896d2e5.__action_status__","label":"6 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"996e681b-8773-42f3-8393-755d7896d2e5.table_name","label":"6 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"996e681b-8773-42f3-8393-755d7896d2e5.record","label":"6 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"33b4b979-4a29-46d0-86e0-a6767e9f368e.__dont_treat_as_error__","label":"4 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"33b4b979-4a29-46d0-86e0-a6767e9f368e.__action_status__","label":"4 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"33b4b979-4a29-46d0-86e0-a6767e9f368e.table_name","label":"4 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"33b4b979-4a29-46d0-86e0-a6767e9f368e.record","label":"4 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.number","label":"Trigger - Record Created➛Request Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_555051_incatec_0_inca_request","column_name":"number"},{"name":"d0c6c421-368b-4509-9068-a3b5edd37b05.__status__","label":"12 - Error Handler➛Error Status","reference_display":"Error Status","type":"object","base_type":"object","attributes":{"uiType":"object","uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"20a0b574-b47f-4542-846f-380fd7e00771.__dont_treat_as_error__","label":"1 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"20a0b574-b47f-4542-846f-380fd7e00771.__action_status__","label":"1 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"20a0b574-b47f-4542-846f-380fd7e00771.table_name","label":"1 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"20a0b574-b47f-4542-846f-380fd7e00771.record","label":"1 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6ae051ad-cbdb-46dc-9a3d-a649df7e5c54.record","label":"2 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6ae051ad-cbdb-46dc-9a3d-a649df7e5c54.table_name","label":"2 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6ae051ad-cbdb-46dc-9a3d-a649df7e5c54.__action_status__","label":"2 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6ae051ad-cbdb-46dc-9a3d-a649df7e5c54.__dont_treat_as_error__","label":"2 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.assignment_group","label":"Trigger - Record Created➛Request Record➛Assignment group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"x_555051_incatec_0_inca_request","column_name":"assignment_group"},{"name":"Created_1.current.assigned_to","label":"Trigger - Record Created➛Request Record➛Assigned to","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_555051_incatec_0_inca_request","column_name":"assigned_to"},{"name":"e430d6d9-4a09-4e9d-b4cd-516125f86b1d.record","label":"3 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e430d6d9-4a09-4e9d-b4cd-516125f86b1d.table_name","label":"3 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e430d6d9-4a09-4e9d-b4cd-516125f86b1d.__action_status__","label":"3 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e430d6d9-4a09-4e9d-b4cd-516125f86b1d.__dont_treat_as_error__","label":"3 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9919af2-7b2a-493d-97e2-28e4c255fc0d.record","label":"5 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9919af2-7b2a-493d-97e2-28e4c255fc0d.table_name","label":"5 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9919af2-7b2a-493d-97e2-28e4c255fc0d.__action_status__","label":"5 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9919af2-7b2a-493d-97e2-28e4c255fc0d.__dont_treat_as_error__","label":"5 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"211fa863-7b57-4a29-93a8-84b7b948ddfa.record","label":"7 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"211fa863-7b57-4a29-93a8-84b7b948ddfa.table_name","label":"7 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"211fa863-7b57-4a29-93a8-84b7b948ddfa.__action_status__","label":"7 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"211fa863-7b57-4a29-93a8-84b7b948ddfa.__dont_treat_as_error__","label":"7 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"66e764e4-3414-4611-9bc5-9b968fc2f4a4.record","label":"8 - Update Record➛Record","reference_display":"Record","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"66e764e4-3414-4611-9bc5-9b968fc2f4a4.table_name","label":"8 - Update Record➛Table","reference_display":"Table","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"66e764e4-3414-4611-9bc5-9b968fc2f4a4.__action_status__","label":"8 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"66e764e4-3414-4611-9bc5-9b968fc2f4a4.__dont_treat_as_error__","label":"8 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"980bc763-f99f-4675-aece-20f96aa894f3.item","label":"9 - For Each➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"fad97229-cbdd-4aff-9858-a173857d57f4.state","label":"10 - Wait For Condition➛State","reference_display":"State","type":"choice","base_type":"choice","choices":[{"label":"Complete","value":"0","order":0.0},{"label":"Timeout","value":"1","order":1.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"2e334039-7a20-4ead-9148-909988f1a7e4"}},{"name":"fad97229-cbdd-4aff-9858-a173857d57f4.__action_status__","label":"10 - Wait For Condition➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"fad97229-cbdd-4aff-9858-a173857d57f4.__dont_treat_as_error__","label":"10 - Wait For Condition➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff00eea6-361d-4273-8c22-71f408c464e3.record","label":"11 - Update Record➛Request Record","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff00eea6-361d-4273-8c22-71f408c464e3.table_name","label":"11 - Update Record➛Request Table","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff00eea6-361d-4273-8c22-71f408c464e3.__action_status__","label":"11 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff00eea6-361d-4273-8c22-71f408c464e3.__dont_treat_as_error__","label":"11 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Request Record","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"reference","base_type":"reference","attributes":{}}]</label_cache>
+        <master_snapshot>568c25eb2fb341107cd2d0e62799b608</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Inca_Onboarding</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>d38bf19c2fccd1107cd2d0e62799b61d</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-01 23:49:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7f23be4a2fbf01107cd2d0e62799b667</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Inca_Onboarding</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="INCATech Help Desk Portal" source="x_555051_incatec_0">8daaf0272fcb01107cd2d0e62799b688</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name>sys_hub_flow_7f23be4a2fbf01107cd2d0e62799b667</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2024-02-07 13:39:28</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>1</version>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=7f23be4a2fbf01107cd2d0e62799b667"/>
+    <sys_variable_value action="delete_multiple" query="document_key=7f23be4a2fbf01107cd2d0e62799b667"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_555051_incatec_0_inca_request">category=miscellaneous^subcategory=onboarding<item display_value="Miscellaneous" endquery="false" field="category" goto="false" newquery="false" operator="=" or="false" value="miscellaneous"/>
+            <item display_value="Onboarding" endquery="false" field="subcategory" goto="false" newquery="false" operator="=" or="false" value="onboarding"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-08 19:32:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d38bf19c2fccd1107cd2d0e62799b61d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:32:30</sys_updated_on>
+        <table>x_555051_incatec_0_inca_request</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"table":"sys_trigger_runner_mapping","id":"bf4e3d902f0015107cd2d0e62799b6d8","name":"trigger_runner","type":"java.util.Collections$UnmodifiableMap"}</data>
+        <identifier>7f23be4a2fbf01107cd2d0e62799b667</identifier>
+        <identifier_type/>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-08 19:44:33</sys_created_on>
+        <sys_id>bf4e3d902f0015107cd2d0e62799b6d8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:33</sys_updated_on>
+        <trigger display_value="">d38bf19c2fccd1107cd2d0e62799b61d</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_json_chunk action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAAAGXLWwqAIBBA0b3MdytwKxGD5fggGUFHLKK99yAo6Pce7ga5MtqYGgYGBaOeZpdTZQPdTc0TYy2UMYYioPrh0wuJBHbXl8T/jpc1r48mRlqE2JA5u9WxEOwH5v2lw4YAAAA=</data>
+        <document_id>bf4e3d902f0015107cd2d0e62799b6d8</document_id>
+        <field>trigger_runner</field>
+        <length>144</length>
+        <position>0</position>
+        <source_table>sys_trigger_runner_mapping</source_table>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-08 19:44:33</sys_created_on>
+        <sys_id>b74e3d902f0015107cd2d0e62799b6d9</sys_id>
+    </sys_json_chunk>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=7f23be4a2fbf01107cd2d0e62799b667^sys_idNOT INbf4e3d902f0015107cd2d0e62799b6d8"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=7f23be4a2fbf01107cd2d0e62799b667"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=7f23be4a2fbf01107cd2d0e62799b667^sys_idNOT IN7f23be4a2fbf01107cd2d0e62799b669"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>7f23be4a2fbf01107cd2d0e62799b667</id>
+        <name>Inca_Onboarding</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-01 23:49:15</sys_created_on>
+        <sys_id>7f23be4a2fbf01107cd2d0e62799b669</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-01 23:49:15</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=7f23be4a2fbf01107cd2d0e62799b669"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=7f23be4a2fbf01107cd2d0e62799b667^sys_idNOT IN645ef3162f7381107cd2d0e62799b6b5,e45ef3162f7381107cd2d0e62799b6ae"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</model>
+        <model_id>7f23be4a2fbf01107cd2d0e62799b667</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_7f23be4a2fbf01107cd2d0e62799b667</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-02 23:56:01</sys_created_on>
+        <sys_id>645ef3162f7381107cd2d0e62799b6b5</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:33</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type/>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=645ef3162f7381107cd2d0e62799b6b5"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</model>
+        <model_id>7f23be4a2fbf01107cd2d0e62799b667</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_7f23be4a2fbf01107cd2d0e62799b667</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-02 23:56:00</sys_created_on>
+        <sys_id>e45ef3162f7381107cd2d0e62799b6ae</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:33</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type/>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e45ef3162f7381107cd2d0e62799b6ae"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=7f23be4a2fbf01107cd2d0e62799b667"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7f23be4a2fbf01107cd2d0e62799b667"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=7f23be4a2fbf01107cd2d0e62799b667^sys_idNOT IN205ef3162f7381107cd2d0e62799b6ba"/>
+    <sys_hub_trigger_instance action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <generation_source/>
+        <name>Created</name>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-02 23:56:01</sys_created_on>
+        <sys_id>205ef3162f7381107cd2d0e62799b6ba</sys_id>
+        <sys_mod_count>37</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:34</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs/>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=205ef3162f7381107cd2d0e62799b6ba"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_trigger_instance</document>
+        <document_key>205ef3162f7381107cd2d0e62799b6ba</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-02 23:56:01</sys_created_on>
+        <sys_id>7c5ef3162f7381107cd2d0e62799b6bb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-02 23:56:01</sys_updated_on>
+        <value>x_555051_incatec_0_inca_request</value>
+        <variable display_value="Table">cfca92e0c31322002841b63b12d3ae00</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_trigger_instance</document>
+        <document_key>205ef3162f7381107cd2d0e62799b6ba</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-02 23:56:01</sys_created_on>
+        <sys_id>f05ef3162f7381107cd2d0e62799b6bb</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 17:16:23</sys_updated_on>
+        <value>category=miscellaneous^subcategory=onboarding</value>
+        <variable display_value="Condition">66aadea0c31322002841b63b12d3aebf</variable>
+    </sys_variable_value>
+    <sys_hub_action_instance action="delete_multiple" query="flow=7f23be4a2fbf01107cd2d0e62799b667^sys_idNOT IN000dcadf2f7701107cd2d0e62799b6a2,032d8edf2f7701107cd2d0e62799b6c7,2bb71a9b2fb701107cd2d0e62799b6fb,3456925b2fb701107cd2d0e62799b66f,8cec4adf2f7701107cd2d0e62799b622,b08d06132fb701107cd2d0e62799b657,cb179e5b2fb701107cd2d0e62799b6a2,ce7bc29f2f7701107cd2d0e62799b6cb,da1a664f2ff705107cd2d0e62799b688,f45ef3162f7381107cd2d0e62799b6c0"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>If required, assign a Datawatch FOB key</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:14:49</sys_created_on>
+        <sys_id>000dcadf2f7701107cd2d0e62799b6a2</sys_id>
+        <sys_mod_count>50</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:45:11</sys_updated_on>
+        <ui_id>c9919af2-7b2a-493d-97e2-28e4c255fc0d</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=000dcadf2f7701107cd2d0e62799b6a2"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>000dcadf2f7701107cd2d0e62799b6a2</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:37:13</sys_created_on>
+        <sys_id>1c22d2572fb701107cd2d0e62799b673</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 19:10:29</sys_updated_on>
+        <value/>
+        <variable display_value="Fields">6de09916c31332002841b63b12d3ae1b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>000dcadf2f7701107cd2d0e62799b6a2</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:37:13</sys_created_on>
+        <sys_id>dc22d2572fb701107cd2d0e62799b673</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:37:13</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=000dcadf2f7701107cd2d0e62799b6a2"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>000dcadf2f7701107cd2d0e62799b6a2</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:37:13</sys_created_on>
+        <sys_id>d422d2572fb701107cd2d0e62799b673</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:37:13</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>000dcadf2f7701107cd2d0e62799b6a2</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:37:13</sys_created_on>
+        <sys_id>9822d2572fb701107cd2d0e62799b673</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:08</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=onboarding^to_do_task=assign a datawatch fob^short_description=If required, assign a Datawatch FOB key^description=If required, assign a Datawatch FOB key^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=000dcadf2f7701107cd2d0e62799b6a2"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=000dcadf2f7701107cd2d0e62799b6a2"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>If equipment is assigned, send the Equipment form to the asset owner</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:15:34</sys_created_on>
+        <sys_id>032d8edf2f7701107cd2d0e62799b6c7</sys_id>
+        <sys_mod_count>48</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:45:11</sys_updated_on>
+        <ui_id>996e681b-8773-42f3-8393-755d7896d2e5</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=032d8edf2f7701107cd2d0e62799b6c7"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>032d8edf2f7701107cd2d0e62799b6c7</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:38:11</sys_created_on>
+        <sys_id>2652d6572fb701107cd2d0e62799b622</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 19:12:23</sys_updated_on>
+        <value/>
+        <variable display_value="Fields">6de09916c31332002841b63b12d3ae1b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>032d8edf2f7701107cd2d0e62799b6c7</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:38:11</sys_created_on>
+        <sys_id>e652d6572fb701107cd2d0e62799b622</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:38:11</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=032d8edf2f7701107cd2d0e62799b6c7"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>032d8edf2f7701107cd2d0e62799b6c7</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:38:11</sys_created_on>
+        <sys_id>ee52d6572fb701107cd2d0e62799b621</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:38:11</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>032d8edf2f7701107cd2d0e62799b6c7</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:38:11</sys_created_on>
+        <sys_id>a252d6572fb701107cd2d0e62799b622</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:08</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=^to_do_task=send_equipment_asset_owner^short_description=If equipment is assigned, send the Equipment form to the asset owner^description=If equipment is assigned, send the Equipment form to the asset owner^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=032d8edf2f7701107cd2d0e62799b6c7"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=032d8edf2f7701107cd2d0e62799b6c7"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <generation_source/>
+        <order>11</order>
+        <parent_ui_id>980bc763-f99f-4675-aece-20f96aa894f3</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 19:01:44</sys_created_on>
+        <sys_id>2bb71a9b2fb701107cd2d0e62799b6fb</sys_id>
+        <sys_mod_count>28</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:45:11</sys_updated_on>
+        <ui_id>51621c9a-1d91-4db2-a78e-26b2a50ab330</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=2bb71a9b2fb701107cd2d0e62799b6fb"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>2bb71a9b2fb701107cd2d0e62799b6fb</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 19:01:44</sys_created_on>
+        <sys_id>27b71a9b2fb701107cd2d0e62799b6fd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 19:01:44</sys_updated_on>
+        <value>x_555051_incatec_0_inca_request</value>
+        <variable display_value="Table">b5d01916c31332002841b63b12d3aec9</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>2bb71a9b2fb701107cd2d0e62799b6fb</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 19:01:44</sys_created_on>
+        <sys_id>63b71a9b2fb701107cd2d0e62799b6fd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 19:01:44</sys_updated_on>
+        <value>state=3</value>
+        <variable display_value="Fields">02d01916c31332002841b63b12d3aeee</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=2bb71a9b2fb701107cd2d0e62799b6fb"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>2bb71a9b2fb701107cd2d0e62799b6fb</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 19:01:44</sys_created_on>
+        <sys_id>2fb71a9b2fb701107cd2d0e62799b6fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 19:01:44</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>{{Created_1.current}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>2bb71a9b2fb701107cd2d0e62799b6fb</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 19:01:44</sys_created_on>
+        <sys_id>6bb71a9b2fb701107cd2d0e62799b6fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 19:01:44</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>2bb71a9b2fb701107cd2d0e62799b6fb</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 19:01:44</sys_created_on>
+        <sys_id>efb71a9b2fb701107cd2d0e62799b6fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 19:01:44</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=2bb71a9b2fb701107cd2d0e62799b6fb"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2bb71a9b2fb701107cd2d0e62799b6fb"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:55:33</sys_created_on>
+        <sys_id>3456925b2fb701107cd2d0e62799b66f</sys_id>
+        <sys_mod_count>32</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:45:11</sys_updated_on>
+        <ui_id>82c1ac92-a78b-41c1-a89a-6274d180584a</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=3456925b2fb701107cd2d0e62799b66f"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>3456925b2fb701107cd2d0e62799b66f</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:55:33</sys_created_on>
+        <sys_id>3c56925b2fb701107cd2d0e62799b671</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:55:33</sys_updated_on>
+        <value>sys_created_on</value>
+        <variable display_value="Order by">c7400a1587003300663ca1bb36cb0b55</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>3456925b2fb701107cd2d0e62799b66f</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:55:33</sys_created_on>
+        <sys_id>fc56925b2fb701107cd2d0e62799b671</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:55:33</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">8f400a1587003300663ca1bb36cb0b4b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=3456925b2fb701107cd2d0e62799b66f"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>3456925b2fb701107cd2d0e62799b66f</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:55:33</sys_created_on>
+        <sys_id>f456925b2fb701107cd2d0e62799b671</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:08</sys_updated_on>
+        <table>var__m_sys_hub_action_input_43400a1587003300663ca1bb36cb0b4b</table>
+        <value>parent={{Created_1.current.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sort_column</field>
+        <id>3456925b2fb701107cd2d0e62799b66f</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:55:33</sys_created_on>
+        <sys_id>3456925b2fb701107cd2d0e62799b671</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:55:33</sys_updated_on>
+        <table>var__m_sys_hub_action_input_43400a1587003300663ca1bb36cb0b4b</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table</field>
+        <id>3456925b2fb701107cd2d0e62799b66f</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:55:33</sys_created_on>
+        <sys_id>b856925b2fb701107cd2d0e62799b671</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:55:33</sys_updated_on>
+        <table>var__m_sys_hub_action_input_43400a1587003300663ca1bb36cb0b4b</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=3456925b2fb701107cd2d0e62799b66f"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3456925b2fb701107cd2d0e62799b66f"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>If required, assign a Laptop</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:14:16</sys_created_on>
+        <sys_id>8cec4adf2f7701107cd2d0e62799b622</sys_id>
+        <sys_mod_count>52</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:45:11</sys_updated_on>
+        <ui_id>33b4b979-4a29-46d0-86e0-a6767e9f368e</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=8cec4adf2f7701107cd2d0e62799b622"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>8cec4adf2f7701107cd2d0e62799b622</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:36:02</sys_created_on>
+        <sys_id>3ad19e172fb701107cd2d0e62799b69c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:36:02</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>8cec4adf2f7701107cd2d0e62799b622</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:36:02</sys_created_on>
+        <sys_id>72d19e172fb701107cd2d0e62799b69c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 19:06:50</sys_updated_on>
+        <value/>
+        <variable display_value="Fields">6de09916c31332002841b63b12d3ae1b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=8cec4adf2f7701107cd2d0e62799b622"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>8cec4adf2f7701107cd2d0e62799b622</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:36:02</sys_created_on>
+        <sys_id>3ad19e172fb701107cd2d0e62799b69b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:36:02</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>8cec4adf2f7701107cd2d0e62799b622</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:36:02</sys_created_on>
+        <sys_id>fed19e172fb701107cd2d0e62799b69b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:08</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=onboarding^to_do_task=assign a laptop^short_description=If required, assign a Laptop^description=If required, assign a Laptop^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=8cec4adf2f7701107cd2d0e62799b622"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8cec4adf2f7701107cd2d0e62799b622"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>If Equipment form is received, checkin signed Equipment form into IT Sharepoint Library</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:17:03</sys_created_on>
+        <sys_id>b08d06132fb701107cd2d0e62799b657</sys_id>
+        <sys_mod_count>46</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:45:11</sys_updated_on>
+        <ui_id>211fa863-7b57-4a29-93a8-84b7b948ddfa</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=b08d06132fb701107cd2d0e62799b657"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>b08d06132fb701107cd2d0e62799b657</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:39:20</sys_created_on>
+        <sys_id>9392da572fb701107cd2d0e62799b6a8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:39:20</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>b08d06132fb701107cd2d0e62799b657</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:39:20</sys_created_on>
+        <sys_id>df92da572fb701107cd2d0e62799b6a7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 19:19:38</sys_updated_on>
+        <value/>
+        <variable display_value="Fields">6de09916c31332002841b63b12d3ae1b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=b08d06132fb701107cd2d0e62799b657"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>b08d06132fb701107cd2d0e62799b657</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:39:20</sys_created_on>
+        <sys_id>9b92da572fb701107cd2d0e62799b6a7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:39:20</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>b08d06132fb701107cd2d0e62799b657</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:39:20</sys_created_on>
+        <sys_id>5f92da572fb701107cd2d0e62799b6a7</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:08</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=onboarding^to_do_task=checkin_signed_equipment_sharepoint^short_description=If Equipment form is received, checkin signed Equipment form into IT Sharepoint Library^description=If Equipment form is received, checkin signed Equipment form into IT Sharepoint Library^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b08d06132fb701107cd2d0e62799b657"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b08d06132fb701107cd2d0e62799b657"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>980bc763-f99f-4675-aece-20f96aa894f3</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:58:58</sys_created_on>
+        <sys_id>cb179e5b2fb701107cd2d0e62799b6a2</sys_id>
+        <sys_mod_count>30</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:45:11</sys_updated_on>
+        <ui_id>fad97229-cbdd-4aff-9858-a173857d57f4</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=cb179e5b2fb701107cd2d0e62799b6a2"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>cb179e5b2fb701107cd2d0e62799b6a2</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:58:59</sys_created_on>
+        <sys_id>07179e5b2fb701107cd2d0e62799b6a5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:58:59</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">45ce8a4187120010663ca1bb36cb0bea</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>cb179e5b2fb701107cd2d0e62799b6a2</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:58:59</sys_created_on>
+        <sys_id>43179e5b2fb701107cd2d0e62799b6a5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:58:59</sys_updated_on>
+        <value>state=3</value>
+        <variable display_value="Conditions">49ce8a4187120010663ca1bb36cb0bef</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=cb179e5b2fb701107cd2d0e62799b6a2"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>cb179e5b2fb701107cd2d0e62799b6a2</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:58:59</sys_created_on>
+        <sys_id>0f179e5b2fb701107cd2d0e62799b6a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:58:59</sys_updated_on>
+        <table>var__m_sys_hub_action_input_89ce8a4187120010663ca1bb36cb0be3</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>cb179e5b2fb701107cd2d0e62799b6a2</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:58:59</sys_created_on>
+        <sys_id>4b179e5b2fb701107cd2d0e62799b6a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:58:59</sys_updated_on>
+        <table>var__m_sys_hub_action_input_89ce8a4187120010663ca1bb36cb0be3</table>
+        <value>{{980bc763-f99f-4675-aece-20f96aa894f3.item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>cb179e5b2fb701107cd2d0e62799b6a2</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:58:59</sys_created_on>
+        <sys_id>cf179e5b2fb701107cd2d0e62799b6a4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:58:59</sys_updated_on>
+        <table>var__m_sys_hub_action_input_89ce8a4187120010663ca1bb36cb0be3</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=cb179e5b2fb701107cd2d0e62799b6a2"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cb179e5b2fb701107cd2d0e62799b6a2"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>If required, assign a Deskphone.</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:08:07</sys_created_on>
+        <sys_id>ce7bc29f2f7701107cd2d0e62799b6cb</sys_id>
+        <sys_mod_count>56</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:45:11</sys_updated_on>
+        <ui_id>e430d6d9-4a09-4e9d-b4cd-516125f86b1d</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=ce7bc29f2f7701107cd2d0e62799b6cb"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>ce7bc29f2f7701107cd2d0e62799b6cb</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:08:07</sys_created_on>
+        <sys_id>8a7bc29f2f7701107cd2d0e62799b6cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:08:07</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>ce7bc29f2f7701107cd2d0e62799b6cb</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:08:07</sys_created_on>
+        <sys_id>c67bc29f2f7701107cd2d0e62799b6cd</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:26:58</sys_updated_on>
+        <value/>
+        <variable display_value="Fields">6de09916c31332002841b63b12d3ae1b</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=ce7bc29f2f7701107cd2d0e62799b6cb"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>ce7bc29f2f7701107cd2d0e62799b6cb</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:08:07</sys_created_on>
+        <sys_id>827bc29f2f7701107cd2d0e62799b6cd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:08:07</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>ce7bc29f2f7701107cd2d0e62799b6cb</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:08:07</sys_created_on>
+        <sys_id>467bc29f2f7701107cd2d0e62799b6cd</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:08</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=onboarding^to_do_task=assign a deskphone^short_description=If required, assign a Deskphone.^description=If required, assign a Deskphone.^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ce7bc29f2f7701107cd2d0e62799b6cb"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ce7bc29f2f7701107cd2d0e62799b6cb"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Check out any assigned assets.</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 01:43:29</sys_created_on>
+        <sys_id>da1a664f2ff705107cd2d0e62799b688</sys_id>
+        <sys_mod_count>70</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:45:11</sys_updated_on>
+        <ui_id>6ae051ad-cbdb-46dc-9a3d-a649df7e5c54</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=da1a664f2ff705107cd2d0e62799b688"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>da1a664f2ff705107cd2d0e62799b688</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:08:07</sys_created_on>
+        <sys_id>ce7bc29f2f7701107cd2d0e62799b6c7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:08:07</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=da1a664f2ff705107cd2d0e62799b688"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>da1a664f2ff705107cd2d0e62799b688</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:08:07</sys_created_on>
+        <sys_id>867bc29f2f7701107cd2d0e62799b6c7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:08:07</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>da1a664f2ff705107cd2d0e62799b688</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:08:07</sys_created_on>
+        <sys_id>4e7bc29f2f7701107cd2d0e62799b6c7</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:08</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=onboarding^to_do_task=check out any assigned assets^short_description=Check out any assigned assets.^description=Check out any assigned assets.^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=da1a664f2ff705107cd2d0e62799b688"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=da1a664f2ff705107cd2d0e62799b688"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment>Create an Asset Management profile.</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-02 23:56:01</sys_created_on>
+        <sys_id>f45ef3162f7381107cd2d0e62799b6c0</sys_id>
+        <sys_mod_count>76</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:45:11</sys_updated_on>
+        <ui_id>20a0b574-b47f-4542-846f-380fd7e00771</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=f45ef3162f7381107cd2d0e62799b6c0"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>f45ef3162f7381107cd2d0e62799b6c0</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 01:43:29</sys_created_on>
+        <sys_id>5a1a664f2ff705107cd2d0e62799b684</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 01:46:05</sys_updated_on>
+        <value/>
+        <variable display_value="Fields">6de09916c31332002841b63b12d3ae1b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>f45ef3162f7381107cd2d0e62799b6c0</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 01:43:29</sys_created_on>
+        <sys_id>5e1a664f2ff705107cd2d0e62799b684</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 01:43:29</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=f45ef3162f7381107cd2d0e62799b6c0"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>f45ef3162f7381107cd2d0e62799b6c0</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 01:43:29</sys_created_on>
+        <sys_id>9e1a664f2ff705107cd2d0e62799b683</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 01:43:29</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>f45ef3162f7381107cd2d0e62799b6c0</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 01:43:29</sys_created_on>
+        <sys_id>d61a664f2ff705107cd2d0e62799b684</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:08</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=onboarding^to_do_task=create_asset_management_profile^short_description=Create an Asset Management profile^description=Create an Asset Management profile^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f45ef3162f7381107cd2d0e62799b6c0"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f45ef3162f7381107cd2d0e62799b6c0"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=7f23be4a2fbf01107cd2d0e62799b667^sys_idNOT IN07179e5b2fb701107cd2d0e62799b68e,161a664f2ff705107cd2d0e62799b68a,1a1a664f2ff705107cd2d0e62799b67f"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8b179e5b2fb701107cd2d0e62799b68d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:58:58</sys_created_on>
+        <sys_id>07179e5b2fb701107cd2d0e62799b68e</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:34</sys_updated_on>
+        <ui_id>980bc763-f99f-4675-aece-20f96aa894f3</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=07179e5b2fb701107cd2d0e62799b68e"/>
+    <sys_element_mapping action="delete_multiple" query="id=07179e5b2fb701107cd2d0e62799b68e"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>items</field>
+        <id>07179e5b2fb701107cd2d0e62799b68e</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 18:58:58</sys_created_on>
+        <sys_id>c7179e5b2fb701107cd2d0e62799b69d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 18:58:58</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_098e1dc5c3e232002841b63b12d3ae33</table>
+        <value>{{82c1ac92-a78b-41c1-a89a-6274d180584a.Records}}</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=07179e5b2fb701107cd2d0e62799b68e"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=07179e5b2fb701107cd2d0e62799b68e"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">9e1a664f2ff705107cd2d0e62799b689</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Top Level Catch">35d60003e6022010a5e40cdd1254dd23</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 01:43:29</sys_created_on>
+        <sys_id>161a664f2ff705107cd2d0e62799b68a</sys_id>
+        <sys_mod_count>40</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:34</sys_updated_on>
+        <ui_id>d0c6c421-368b-4509-9068-a3b5edd37b05</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=161a664f2ff705107cd2d0e62799b68a"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>161a664f2ff705107cd2d0e62799b68a</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 01:43:29</sys_created_on>
+        <sys_id>2a1a664f2ff705107cd2d0e62799b68d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 01:43:29</sys_updated_on>
+        <value>1</value>
+        <variable display_value="enabled">dd70187cc36e20105553b740ad40dddc</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>161a664f2ff705107cd2d0e62799b68a</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 01:43:29</sys_created_on>
+        <sys_id>661a664f2ff705107cd2d0e62799b68d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-05 01:43:29</sys_updated_on>
+        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"620ae830-f089-4bb7-b87a-596632299baf\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</value>
+        <variable display_value="Error Status">0f72a5a25b132010b61ea2013781c749</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_logic_input_35d60003e6022010a5e40cdd1254dd23^id=161a664f2ff705107cd2d0e62799b68a"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=161a664f2ff705107cd2d0e62799b68a"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=161a664f2ff705107cd2d0e62799b68a"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">1e1a664f2ff705107cd2d0e62799b67e</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Top Level Try">e9060aa2c3013010ace8b740ad40dd51</logic_definition>
+        <order>0</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-05 01:43:29</sys_created_on>
+        <sys_id>1a1a664f2ff705107cd2d0e62799b67f</sys_id>
+        <sys_mod_count>34</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:34</sys_updated_on>
+        <ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=1a1a664f2ff705107cd2d0e62799b67f"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=1a1a664f2ff705107cd2d0e62799b67f"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=1a1a664f2ff705107cd2d0e62799b67f"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=7f23be4a2fbf01107cd2d0e62799b667"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=7f23be4a2fbf01107cd2d0e62799b667"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=7f23be4a2fbf01107cd2d0e62799b667"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_7f23be4a2fbf01107cd2d0e62799b667</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-02 23:56:01</sys_created_on>
+        <sys_id>6c5ef3162f7381107cd2d0e62799b6b7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="INCATech Help Desk Portal" source="x_555051_incatec_0">8daaf0272fcb01107cd2d0e62799b688</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_7f23be4a2fbf01107cd2d0e62799b667_table_name_en</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-02 23:56:01</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_7f23be4a2fbf01107cd2d0e62799b667</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-02 23:56:01</sys_created_on>
+        <sys_id>e45ef3162f7381107cd2d0e62799b6b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record</sys_name>
+        <sys_package display_value="INCATech Help Desk Portal" source="x_555051_incatec_0">8daaf0272fcb01107cd2d0e62799b688</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_7f23be4a2fbf01107cd2d0e62799b667_current_en</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-02 23:56:01</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_7f23be4a2fbf01107cd2d0e62799b667"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_7f23be4a2fbf01107cd2d0e62799b667"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes/>
+        <authored_on_release_version/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Onboarding workflow</description>
+        <flow_priority/>
+        <internal_name>inca_onboarding</internal_name>
+        <label_cache>[{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Request Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_555051_incatec_0_inca_request","column_name":"sys_id"},{"name":"51621c9a-1d91-4db2-a78e-26b2a50ab330.__dont_treat_as_error__","label":"11 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"51621c9a-1d91-4db2-a78e-26b2a50ab330.__action_status__","label":"11 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"51621c9a-1d91-4db2-a78e-26b2a50ab330.table_name","label":"11 - Update Record➛Request Table","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"51621c9a-1d91-4db2-a78e-26b2a50ab330.record","label":"11 - Update Record➛Request Record","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"224aa072-6717-455b-8296-3ba640122fda.__dont_treat_as_error__","label":"12 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","visible_in_ui":"false","action_error_output":"true"}},{"name":"224aa072-6717-455b-8296-3ba640122fda.__action_status__","label":"12 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"object","action_error_output":"true"}},{"name":"224aa072-6717-455b-8296-3ba640122fda.table_name","label":"12 - Update Record➛Request Table","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"224aa072-6717-455b-8296-3ba640122fda.record","label":"12 - Update Record➛Request Record","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"82c1ac92-a78b-41c1-a89a-6274d180584a.__dont_treat_as_error__","label":"8 - Look Up Records➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"82c1ac92-a78b-41c1-a89a-6274d180584a.__action_status__","label":"8 - Look Up Records➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"82c1ac92-a78b-41c1-a89a-6274d180584a.Count","label":"8 - Look Up Records➛Count","reference_display":"Count","type":"integer","base_type":"integer","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"82c1ac92-a78b-41c1-a89a-6274d180584a.Table","label":"8 - Look Up Records➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"82c1ac92-a78b-41c1-a89a-6274d180584a.Records","label":"8 - Look Up Records➛INCATech Task Records","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"records","base_type":"records","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff671966-28d2-436b-9d58-f207eb3b84e8.__dont_treat_as_error__","label":"9 - Wait For Condition➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"boolean","visible_in_ui":"false","action_error_output":"true"}},{"name":"ff671966-28d2-436b-9d58-f207eb3b84e8.__action_status__","label":"9 - Wait For Condition➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"object","action_error_output":"true"}},{"name":"ff671966-28d2-436b-9d58-f207eb3b84e8.state","label":"9 - Wait For Condition➛State","reference_display":"State","type":"choice","base_type":"choice","choices":[{"label":"Complete","value":"0","order":0.0},{"label":"Timeout","value":"1","order":1.0}],"attributes":{"uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"choice","uiUniqueId":"2e334039-7a20-4ead-9148-909988f1a7e4"}},{"name":"996e681b-8773-42f3-8393-755d7896d2e5.__dont_treat_as_error__","label":"6 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"996e681b-8773-42f3-8393-755d7896d2e5.__action_status__","label":"6 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"996e681b-8773-42f3-8393-755d7896d2e5.table_name","label":"6 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"996e681b-8773-42f3-8393-755d7896d2e5.record","label":"6 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"33b4b979-4a29-46d0-86e0-a6767e9f368e.__dont_treat_as_error__","label":"4 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"33b4b979-4a29-46d0-86e0-a6767e9f368e.__action_status__","label":"4 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"33b4b979-4a29-46d0-86e0-a6767e9f368e.table_name","label":"4 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"33b4b979-4a29-46d0-86e0-a6767e9f368e.record","label":"4 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.number","label":"Trigger - Record Created➛Request Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_555051_incatec_0_inca_request","column_name":"number"},{"name":"d0c6c421-368b-4509-9068-a3b5edd37b05.__status__","label":"12 - Error Handler➛Error Status","reference_display":"Error Status","type":"object","base_type":"object","attributes":{"uiType":"object","uiTypeLabel":"Object","co_type_name":"FDACTIONSTATUS","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"20a0b574-b47f-4542-846f-380fd7e00771.__dont_treat_as_error__","label":"1 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"20a0b574-b47f-4542-846f-380fd7e00771.__action_status__","label":"1 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"20a0b574-b47f-4542-846f-380fd7e00771.table_name","label":"1 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"20a0b574-b47f-4542-846f-380fd7e00771.record","label":"1 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6ae051ad-cbdb-46dc-9a3d-a649df7e5c54.record","label":"2 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6ae051ad-cbdb-46dc-9a3d-a649df7e5c54.table_name","label":"2 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6ae051ad-cbdb-46dc-9a3d-a649df7e5c54.__action_status__","label":"2 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"6ae051ad-cbdb-46dc-9a3d-a649df7e5c54.__dont_treat_as_error__","label":"2 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current.assignment_group","label":"Trigger - Record Created➛Request Record➛Assignment group","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","parent_table_name":"x_555051_incatec_0_inca_request","column_name":"assignment_group"},{"name":"Created_1.current.assigned_to","label":"Trigger - Record Created➛Request Record➛Assigned to","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_555051_incatec_0_inca_request","column_name":"assigned_to"},{"name":"e430d6d9-4a09-4e9d-b4cd-516125f86b1d.record","label":"3 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e430d6d9-4a09-4e9d-b4cd-516125f86b1d.table_name","label":"3 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e430d6d9-4a09-4e9d-b4cd-516125f86b1d.__action_status__","label":"3 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"e430d6d9-4a09-4e9d-b4cd-516125f86b1d.__dont_treat_as_error__","label":"3 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9919af2-7b2a-493d-97e2-28e4c255fc0d.record","label":"5 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9919af2-7b2a-493d-97e2-28e4c255fc0d.table_name","label":"5 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9919af2-7b2a-493d-97e2-28e4c255fc0d.__action_status__","label":"5 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"c9919af2-7b2a-493d-97e2-28e4c255fc0d.__dont_treat_as_error__","label":"5 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"211fa863-7b57-4a29-93a8-84b7b948ddfa.record","label":"7 - Create Record➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"211fa863-7b57-4a29-93a8-84b7b948ddfa.table_name","label":"7 - Create Record➛INCATech Task Table","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"211fa863-7b57-4a29-93a8-84b7b948ddfa.__action_status__","label":"7 - Create Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"211fa863-7b57-4a29-93a8-84b7b948ddfa.__dont_treat_as_error__","label":"7 - Create Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"66e764e4-3414-4611-9bc5-9b968fc2f4a4.record","label":"8 - Update Record➛Record","reference_display":"Record","type":"document_id","base_type":"document_id","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"66e764e4-3414-4611-9bc5-9b968fc2f4a4.table_name","label":"8 - Update Record➛Table","reference_display":"Table","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"66e764e4-3414-4611-9bc5-9b968fc2f4a4.__action_status__","label":"8 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"66e764e4-3414-4611-9bc5-9b968fc2f4a4.__dont_treat_as_error__","label":"8 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"980bc763-f99f-4675-aece-20f96aa894f3.item","label":"9 - For Each➛INCATech Task Record","reference":"x_555051_incatec_0_inca_incident_task","reference_display":"INCATech Task","type":"reference","base_type":"reference","attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"fad97229-cbdd-4aff-9858-a173857d57f4.state","label":"10 - Wait For Condition➛State","reference_display":"State","type":"choice","base_type":"choice","choices":[{"label":"Complete","value":"0","order":0.0},{"label":"Timeout","value":"1","order":1.0}],"attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"2e334039-7a20-4ead-9148-909988f1a7e4"}},{"name":"fad97229-cbdd-4aff-9858-a173857d57f4.__action_status__","label":"10 - Wait For Condition➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"fad97229-cbdd-4aff-9858-a173857d57f4.__dont_treat_as_error__","label":"10 - Wait For Condition➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff00eea6-361d-4273-8c22-71f408c464e3.record","label":"11 - Update Record➛Request Record","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff00eea6-361d-4273-8c22-71f408c464e3.table_name","label":"11 - Update Record➛Request Table","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff00eea6-361d-4273-8c22-71f408c464e3.__action_status__","label":"11 - Update Record➛Action Status","reference_display":"Action Status","type":"object","base_type":"object","attributes":{"uiType":"object","co_type_name":"FDACTIONSTATUS","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"ff00eea6-361d-4273-8c22-71f408c464e3.__dont_treat_as_error__","label":"11 - Update Record➛Don\u0027t Treat as Error","reference_display":"Don\u0027t Treat as Error","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","visible_in_ui":"false","action_error_output":"true","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"Created_1.current","label":"Trigger - Record Created➛Request Record","reference":"x_555051_incatec_0_inca_request","reference_display":"Request","type":"reference","base_type":"reference","attributes":{}}]</label_cache>
+        <master>true</master>
+        <name>Inca_Onboarding</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Inca_Onboarding">7f23be4a2fbf01107cd2d0e62799b667</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:27</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>568c25eb2fb341107cd2d0e62799b608</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:29</sys_updated_on>
+        <type>flow</type>
+        <version>1</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=568c25eb2fb341107cd2d0e62799b608"/>
+    <sys_variable_value action="delete_multiple" query="document_key=568c25eb2fb341107cd2d0e62799b608"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=568c25eb2fb341107cd2d0e62799b608"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=568c25eb2fb341107cd2d0e62799b608^sys_idNOT INd28c25eb2fb341107cd2d0e62799b609"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>568c25eb2fb341107cd2d0e62799b608</id>
+        <name>Inca_Onboarding</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:27</sys_created_on>
+        <sys_id>d28c25eb2fb341107cd2d0e62799b609</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:27</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=d28c25eb2fb341107cd2d0e62799b609"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=568c25eb2fb341107cd2d0e62799b608^sys_idNOT IN1a8c25eb2fb341107cd2d0e62799b60a,e68c25eb2fb341107cd2d0e62799b625"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</model>
+        <model_id>568c25eb2fb341107cd2d0e62799b608</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_568c25eb2fb341107cd2d0e62799b608</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:27</sys_created_on>
+        <sys_id>1a8c25eb2fb341107cd2d0e62799b60a</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:28</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type/>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1a8c25eb2fb341107cd2d0e62799b60a"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</model>
+        <model_id>568c25eb2fb341107cd2d0e62799b608</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_568c25eb2fb341107cd2d0e62799b608</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>e68c25eb2fb341107cd2d0e62799b625</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:28</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type/>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e68c25eb2fb341107cd2d0e62799b625"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=568c25eb2fb341107cd2d0e62799b608"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=568c25eb2fb341107cd2d0e62799b608"/>
+    <sys_hub_trigger_instance action="delete_multiple" query="flow=568c25eb2fb341107cd2d0e62799b608^sys_idNOT INc38c25eb2fb341107cd2d0e62799b696"/>
+    <sys_hub_trigger_instance action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <generation_source/>
+        <name>Created</name>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:30</sys_created_on>
+        <sys_id>c38c25eb2fb341107cd2d0e62799b696</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:33</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs/>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=c38c25eb2fb341107cd2d0e62799b696"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_trigger_instance</document>
+        <document_key>c38c25eb2fb341107cd2d0e62799b696</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:30</sys_created_on>
+        <sys_id>8f8c25eb2fb341107cd2d0e62799b697</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:30</sys_updated_on>
+        <value>x_555051_incatec_0_inca_request</value>
+        <variable display_value="Table">cfca92e0c31322002841b63b12d3ae00</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_trigger_instance</document>
+        <document_key>c38c25eb2fb341107cd2d0e62799b696</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:30</sys_created_on>
+        <sys_id>cb8c25eb2fb341107cd2d0e62799b697</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:30</sys_updated_on>
+        <value>category=miscellaneous^subcategory=onboarding</value>
+        <variable display_value="Condition">66aadea0c31322002841b63b12d3aebf</variable>
+    </sys_variable_value>
+    <sys_hub_action_instance action="delete_multiple" query="flow=568c25eb2fb341107cd2d0e62799b608^sys_idNOT IN228c25eb2fb341107cd2d0e62799b653,268c25eb2fb341107cd2d0e62799b64d,368c25eb2fb341107cd2d0e62799b65d,3a8c25eb2fb341107cd2d0e62799b667,3e8c25eb2fb341107cd2d0e62799b68b,4f8c25eb2fb341107cd2d0e62799b693,728c25eb2fb341107cd2d0e62799b682,a28c25eb2fb341107cd2d0e62799b658,b68c25eb2fb341107cd2d0e62799b662,ba8c25eb2fb341107cd2d0e62799b66c"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment>Check out any assigned assets.</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>228c25eb2fb341107cd2d0e62799b653</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:29</sys_updated_on>
+        <ui_id>6ae051ad-cbdb-46dc-9a3d-a649df7e5c54</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=228c25eb2fb341107cd2d0e62799b653"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>228c25eb2fb341107cd2d0e62799b653</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>268c25eb2fb341107cd2d0e62799b654</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:28</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=228c25eb2fb341107cd2d0e62799b653"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>228c25eb2fb341107cd2d0e62799b653</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>ee8c25eb2fb341107cd2d0e62799b653</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:28</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>228c25eb2fb341107cd2d0e62799b653</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>a28c25eb2fb341107cd2d0e62799b654</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:27</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=onboarding^to_do_task=check out any assigned assets^short_description=Check out any assigned assets.^description=Check out any assigned assets.^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=228c25eb2fb341107cd2d0e62799b653"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=228c25eb2fb341107cd2d0e62799b653"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment>Create an Asset Management profile.</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>268c25eb2fb341107cd2d0e62799b64d</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:28</sys_updated_on>
+        <ui_id>20a0b574-b47f-4542-846f-380fd7e00771</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=268c25eb2fb341107cd2d0e62799b64d"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>268c25eb2fb341107cd2d0e62799b64d</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>228c25eb2fb341107cd2d0e62799b64f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:28</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=268c25eb2fb341107cd2d0e62799b64d"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>268c25eb2fb341107cd2d0e62799b64d</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>ea8c25eb2fb341107cd2d0e62799b64e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:28</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>268c25eb2fb341107cd2d0e62799b64d</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>ae8c25eb2fb341107cd2d0e62799b64e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:27</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=onboarding^to_do_task=create_asset_management_profile^short_description=Create an Asset Management profile^description=Create an Asset Management profile^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=268c25eb2fb341107cd2d0e62799b64d"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=268c25eb2fb341107cd2d0e62799b64d"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment>If required, assign a Laptop</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>368c25eb2fb341107cd2d0e62799b65d</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:29</sys_updated_on>
+        <ui_id>33b4b979-4a29-46d0-86e0-a6767e9f368e</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=368c25eb2fb341107cd2d0e62799b65d"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>368c25eb2fb341107cd2d0e62799b65d</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>3a8c25eb2fb341107cd2d0e62799b65e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=368c25eb2fb341107cd2d0e62799b65d"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>368c25eb2fb341107cd2d0e62799b65d</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>f28c25eb2fb341107cd2d0e62799b65e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>368c25eb2fb341107cd2d0e62799b65d</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>b68c25eb2fb341107cd2d0e62799b65e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:27</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=onboarding^to_do_task=assign a laptop^short_description=If required, assign a Laptop^description=If required, assign a Laptop^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=368c25eb2fb341107cd2d0e62799b65d"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=368c25eb2fb341107cd2d0e62799b65d"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment>If equipment is assigned, send the Equipment form to the asset owner</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>3a8c25eb2fb341107cd2d0e62799b667</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:29</sys_updated_on>
+        <ui_id>996e681b-8773-42f3-8393-755d7896d2e5</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=3a8c25eb2fb341107cd2d0e62799b667"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>3a8c25eb2fb341107cd2d0e62799b667</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>3e8c25eb2fb341107cd2d0e62799b668</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=3a8c25eb2fb341107cd2d0e62799b667"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>3a8c25eb2fb341107cd2d0e62799b667</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>f68c25eb2fb341107cd2d0e62799b668</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>3a8c25eb2fb341107cd2d0e62799b667</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>ba8c25eb2fb341107cd2d0e62799b668</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:28</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=^to_do_task=send_equipment_asset_owner^short_description=If equipment is assigned, send the Equipment form to the asset owner^description=If equipment is assigned, send the Equipment form to the asset owner^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=3a8c25eb2fb341107cd2d0e62799b667"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3a8c25eb2fb341107cd2d0e62799b667"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
+        <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>980bc763-f99f-4675-aece-20f96aa894f3</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>3e8c25eb2fb341107cd2d0e62799b68b</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:29</sys_updated_on>
+        <ui_id>fad97229-cbdd-4aff-9858-a173857d57f4</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=3e8c25eb2fb341107cd2d0e62799b68b"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>3e8c25eb2fb341107cd2d0e62799b68b</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>b28c25eb2fb341107cd2d0e62799b68e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">45ce8a4187120010663ca1bb36cb0bea</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>3e8c25eb2fb341107cd2d0e62799b68b</document_key>
+        <order>3</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>fe8c25eb2fb341107cd2d0e62799b68d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <value>state=3</value>
+        <variable display_value="Conditions">49ce8a4187120010663ca1bb36cb0bef</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=3e8c25eb2fb341107cd2d0e62799b68b"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>3e8c25eb2fb341107cd2d0e62799b68b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>ba8c25eb2fb341107cd2d0e62799b68d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <table>var__m_sys_hub_action_input_89ce8a4187120010663ca1bb36cb0be3</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>3e8c25eb2fb341107cd2d0e62799b68b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>f68c25eb2fb341107cd2d0e62799b68d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <table>var__m_sys_hub_action_input_89ce8a4187120010663ca1bb36cb0be3</table>
+        <value>{{980bc763-f99f-4675-aece-20f96aa894f3.item}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>3e8c25eb2fb341107cd2d0e62799b68b</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>7e8c25eb2fb341107cd2d0e62799b68d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <table>var__m_sys_hub_action_input_89ce8a4187120010663ca1bb36cb0be3</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=3e8c25eb2fb341107cd2d0e62799b68b"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3e8c25eb2fb341107cd2d0e62799b68b"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <generation_source/>
+        <order>11</order>
+        <parent_ui_id>980bc763-f99f-4675-aece-20f96aa894f3</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:30</sys_created_on>
+        <sys_id>4f8c25eb2fb341107cd2d0e62799b693</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:29</sys_updated_on>
+        <ui_id>51621c9a-1d91-4db2-a78e-26b2a50ab330</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=4f8c25eb2fb341107cd2d0e62799b693"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>4f8c25eb2fb341107cd2d0e62799b693</document_key>
+        <order>50</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:30</sys_created_on>
+        <sys_id>4f8c25eb2fb341107cd2d0e62799b695</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:30</sys_updated_on>
+        <value>x_555051_incatec_0_inca_request</value>
+        <variable display_value="Table">b5d01916c31332002841b63b12d3aec9</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>4f8c25eb2fb341107cd2d0e62799b693</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:30</sys_created_on>
+        <sys_id>8b8c25eb2fb341107cd2d0e62799b695</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:30</sys_updated_on>
+        <value>state=3</value>
+        <variable display_value="Fields">02d01916c31332002841b63b12d3aeee</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=4f8c25eb2fb341107cd2d0e62799b693"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record</field>
+        <id>4f8c25eb2fb341107cd2d0e62799b693</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:30</sys_created_on>
+        <sys_id>478c25eb2fb341107cd2d0e62799b695</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:30</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value>{{Created_1.current}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>4f8c25eb2fb341107cd2d0e62799b693</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:30</sys_created_on>
+        <sys_id>838c25eb2fb341107cd2d0e62799b695</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:30</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>4f8c25eb2fb341107cd2d0e62799b693</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:30</sys_created_on>
+        <sys_id>0b8c25eb2fb341107cd2d0e62799b695</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:30</sys_updated_on>
+        <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=4f8c25eb2fb341107cd2d0e62799b693"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4f8c25eb2fb341107cd2d0e62799b693"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>728c25eb2fb341107cd2d0e62799b682</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:29</sys_updated_on>
+        <ui_id>82c1ac92-a78b-41c1-a89a-6274d180584a</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=728c25eb2fb341107cd2d0e62799b682"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>728c25eb2fb341107cd2d0e62799b682</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>768c25eb2fb341107cd2d0e62799b684</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">8f400a1587003300663ca1bb36cb0b4b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>728c25eb2fb341107cd2d0e62799b682</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>b28c25eb2fb341107cd2d0e62799b684</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <value>sys_created_on</value>
+        <variable display_value="Order by">c7400a1587003300663ca1bb36cb0b55</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=728c25eb2fb341107cd2d0e62799b682"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>728c25eb2fb341107cd2d0e62799b682</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>7e8c25eb2fb341107cd2d0e62799b683</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:28</sys_updated_on>
+        <table>var__m_sys_hub_action_input_43400a1587003300663ca1bb36cb0b4b</table>
+        <value>parent={{Created_1.current.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>sort_column</field>
+        <id>728c25eb2fb341107cd2d0e62799b682</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>ba8c25eb2fb341107cd2d0e62799b683</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <table>var__m_sys_hub_action_input_43400a1587003300663ca1bb36cb0b4b</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table</field>
+        <id>728c25eb2fb341107cd2d0e62799b682</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>328c25eb2fb341107cd2d0e62799b684</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <table>var__m_sys_hub_action_input_43400a1587003300663ca1bb36cb0b4b</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=728c25eb2fb341107cd2d0e62799b682"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=728c25eb2fb341107cd2d0e62799b682"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment>If required, assign a Deskphone.</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>a28c25eb2fb341107cd2d0e62799b658</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:29</sys_updated_on>
+        <ui_id>e430d6d9-4a09-4e9d-b4cd-516125f86b1d</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=a28c25eb2fb341107cd2d0e62799b658"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>a28c25eb2fb341107cd2d0e62799b658</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>a68c25eb2fb341107cd2d0e62799b659</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:28</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=a28c25eb2fb341107cd2d0e62799b658"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>a28c25eb2fb341107cd2d0e62799b658</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>628c25eb2fb341107cd2d0e62799b659</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:28</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>a28c25eb2fb341107cd2d0e62799b658</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>268c25eb2fb341107cd2d0e62799b659</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:27</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=onboarding^to_do_task=assign a deskphone^short_description=If required, assign a Deskphone.^description=If required, assign a Deskphone.^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=a28c25eb2fb341107cd2d0e62799b658"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a28c25eb2fb341107cd2d0e62799b658"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment>If required, assign a Datawatch FOB key</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>b68c25eb2fb341107cd2d0e62799b662</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:29</sys_updated_on>
+        <ui_id>c9919af2-7b2a-493d-97e2-28e4c255fc0d</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=b68c25eb2fb341107cd2d0e62799b662"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>b68c25eb2fb341107cd2d0e62799b662</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>ba8c25eb2fb341107cd2d0e62799b663</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=b68c25eb2fb341107cd2d0e62799b662"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>b68c25eb2fb341107cd2d0e62799b662</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>768c25eb2fb341107cd2d0e62799b663</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>b68c25eb2fb341107cd2d0e62799b662</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>3a8c25eb2fb341107cd2d0e62799b663</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:27</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=onboarding^to_do_task=assign a datawatch fob^short_description=If required, assign a Datawatch FOB key^description=If required, assign a Datawatch FOB key^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b68c25eb2fb341107cd2d0e62799b662"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b68c25eb2fb341107cd2d0e62799b662"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment>If Equipment form is received, checkin signed Equipment form into IT Sharepoint Library</comment>
+        <display_text/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <generation_source/>
+        <order>7</order>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>ba8c25eb2fb341107cd2d0e62799b66c</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:29</sys_updated_on>
+        <ui_id>211fa863-7b57-4a29-93a8-84b7b948ddfa</ui_id>
+        <updation_source/>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=ba8c25eb2fb341107cd2d0e62799b66c"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>ba8c25eb2fb341107cd2d0e62799b66c</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>be8c25eb2fb341107cd2d0e62799b66d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <value>x_555051_incatec_0_inca_incident_task</value>
+        <variable display_value="Table">61e05916c31332002841b63b12d3aee4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=ba8c25eb2fb341107cd2d0e62799b66c"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table_name</field>
+        <id>ba8c25eb2fb341107cd2d0e62799b66c</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>7a8c25eb2fb341107cd2d0e62799b66d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:29</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>values</field>
+        <id>ba8c25eb2fb341107cd2d0e62799b66c</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:29</sys_created_on>
+        <sys_id>3e8c25eb2fb341107cd2d0e62799b66d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:28</sys_updated_on>
+        <table>var__m_sys_hub_action_input_2de05916c31332002841b63b12d3aee1</table>
+        <value>parent={{Created_1.current.sys_id}}^assignment_group={{Created_1.current.assignment_group}}^active=true^type=onboarding^to_do_task=checkin_signed_equipment_sharepoint^short_description=If Equipment form is received, checkin signed Equipment form into IT Sharepoint Library^description=If Equipment form is received, checkin signed Equipment form into IT Sharepoint Library^state=1</value>
+    </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ba8c25eb2fb341107cd2d0e62799b66c"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ba8c25eb2fb341107cd2d0e62799b66c"/>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=568c25eb2fb341107cd2d0e62799b608^sys_idNOT IN6a8c25eb2fb341107cd2d0e62799b630,a28c25eb2fb341107cd2d0e62799b640,ee8c25eb2fb341107cd2d0e62799b643"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">1e1a664f2ff705107cd2d0e62799b67e</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Top Level Try">e9060aa2c3013010ace8b740ad40dd51</logic_definition>
+        <order>0</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>6a8c25eb2fb341107cd2d0e62799b630</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:28</sys_updated_on>
+        <ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=6a8c25eb2fb341107cd2d0e62799b630"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=6a8c25eb2fb341107cd2d0e62799b630"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=6a8c25eb2fb341107cd2d0e62799b630"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8b179e5b2fb701107cd2d0e62799b68d</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>0b58d628-91b4-40bc-ab68-37cbd51b1136</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>a28c25eb2fb341107cd2d0e62799b640</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:29</sys_updated_on>
+        <ui_id>980bc763-f99f-4675-aece-20f96aa894f3</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=a28c25eb2fb341107cd2d0e62799b640"/>
+    <sys_element_mapping action="delete_multiple" query="id=a28c25eb2fb341107cd2d0e62799b640"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>items</field>
+        <id>a28c25eb2fb341107cd2d0e62799b640</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>ee8c25eb2fb341107cd2d0e62799b642</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:28</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_098e1dc5c3e232002841b63b12d3ae33</table>
+        <value>{{82c1ac92-a78b-41c1-a89a-6274d180584a.Records}}</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=a28c25eb2fb341107cd2d0e62799b640"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=a28c25eb2fb341107cd2d0e62799b640"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">9e1a664f2ff705107cd2d0e62799b689</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Inca_Onboarding">568c25eb2fb341107cd2d0e62799b608</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <inputs/>
+        <logic_definition display_value="Top Level Catch">35d60003e6022010a5e40cdd1254dd23</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>ee8c25eb2fb341107cd2d0e62799b643</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:29</sys_updated_on>
+        <ui_id>d0c6c421-368b-4509-9068-a3b5edd37b05</ui_id>
+        <updation_source/>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=ee8c25eb2fb341107cd2d0e62799b643"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>ee8c25eb2fb341107cd2d0e62799b643</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>6a8c25eb2fb341107cd2d0e62799b647</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:28</sys_updated_on>
+        <value>1</value>
+        <variable display_value="enabled">dd70187cc36e20105553b740ad40dddc</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>ee8c25eb2fb341107cd2d0e62799b643</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>a28c25eb2fb341107cd2d0e62799b647</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:28</sys_updated_on>
+        <value>{"version":"1.0","complexObjectSchema":{"FlowDesigner:FDACTIONSTATUS":{"code":"Integer","code.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Integer\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"integer\",\"default_value\":\"\",\"label\":\"Code\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"40\"}"},"message":"String","message.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"default_value\":\"\",\"label\":\"Message\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"4000\"}"}},"FlowDesigner:FDACTIONSTATUS.$type_facets":{"SimpleMapFacet":"{\"default_value\":\"\",\"label\":\"Action Status\",\"action_error_output\":\"true\",\"mandatory\":\"false\",\"uiUniqueId\":\"620ae830-f089-4bb7-b87a-596632299baf\",\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDACTIONSTATUS\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":null,\"uiType\":\"object\",\"order\":\"1\",\"max_length\":\"65000\"}"}},"complexObject":{"code":{"$cv":{"$c":"java.lang.String","$v":""}},"message":{"$cv":{"$c":"java.lang.String","$v":""}}},"serializationFormat":"JSON"}</value>
+        <variable display_value="Error Status">0f72a5a25b132010b61ea2013781c749</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_logic_input_35d60003e6022010a5e40cdd1254dd23^id=ee8c25eb2fb341107cd2d0e62799b643"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=ee8c25eb2fb341107cd2d0e62799b643"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=ee8c25eb2fb341107cd2d0e62799b643"/>
+    <sys_hub_sub_flow_instance action="delete_multiple" query="flow=568c25eb2fb341107cd2d0e62799b608"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=568c25eb2fb341107cd2d0e62799b608"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=568c25eb2fb341107cd2d0e62799b608"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_568c25eb2fb341107cd2d0e62799b608</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>ee8c25eb2fb341107cd2d0e62799b621</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record</sys_name>
+        <sys_package display_value="INCATech Help Desk Portal" source="x_555051_incatec_0">8daaf0272fcb01107cd2d0e62799b688</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_568c25eb2fb341107cd2d0e62799b608_current_en</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:28</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_568c25eb2fb341107cd2d0e62799b608</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:28</sys_created_on>
+        <sys_id>ee8c25eb2fb341107cd2d0e62799b629</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Table Name</sys_name>
+        <sys_package display_value="INCATech Help Desk Portal" source="x_555051_incatec_0">8daaf0272fcb01107cd2d0e62799b688</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name>sys_documentation_var__m_sys_hub_flow_input_568c25eb2fb341107cd2d0e62799b608_table_name_en</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-06 10:31:28</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_568c25eb2fb341107cd2d0e62799b608"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_568c25eb2fb341107cd2d0e62799b608"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>7f23be4a2fbf01107cd2d0e62799b667</sys_id>
+        <latest_snapshot>568c25eb2fb341107cd2d0e62799b608</latest_snapshot>
+        <compiler_build>glide-sandiego-12-22-2021__patch1-03-02-2022_03-17-2022_1811.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=7f23be4a2fbf01107cd2d0e62799b667^sys_idNOT INff8c65eb2fb341107cd2d0e62799b640"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"ff8c65eb2fb341107cd2d0e62799b640","name":"plan","plan_signature":null}}</plan>
+        <plan_id>7f23be4a2fbf01107cd2d0e62799b667</plan_id>
+        <snapshot>b47e71d02f0015107cd2d0e62799b651</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2022-06-06 10:31:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ff8c65eb2fb341107cd2d0e62799b640</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-08 19:44:33</sys_updated_on>
+        <trigger display_value="">d38bf19c2fccd1107cd2d0e62799b61d</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=7f23be4a2fbf01107cd2d0e62799b667"/>
+</record_update>

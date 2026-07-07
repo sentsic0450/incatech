@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_m2m_predicate_bundle">
+    <sys_ux_composite_data_m2m_predicate_bundle action="INSERT_OR_UPDATE">
+        <dataset display_value="Custom Portal Landing - Popular Articles">68e8304912eb45107f3c496a31f58e70</dataset>
+        <order/>
+        <predicate_bundle display_value="Popular articles bundle">2ce83049cbeb4510d4fedf05af18d86e</predicate_bundle>
+        <sys_class_name>sys_ux_composite_data_m2m_predicate_bundle</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2022-05-17 02:05:24</sys_created_on>
+        <sys_id>6ce8304952eb4510752b13538c431e6f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="INCATech Help Desk Portal" source="x_555051_incatec_0">8daaf0272fcb01107cd2d0e62799b688</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+        <sys_update_name>sys_ux_composite_data_m2m_predicate_bundle_6ce8304952eb4510752b13538c431e6f</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2022-05-17 02:05:24</sys_updated_on>
+    </sys_ux_composite_data_m2m_predicate_bundle>
+</record_update>

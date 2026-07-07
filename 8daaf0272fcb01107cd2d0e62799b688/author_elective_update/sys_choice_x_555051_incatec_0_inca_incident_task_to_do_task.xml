@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="to_do_task" table="x_555051_incatec_0_inca_incident_task" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>to_do_task</element>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-05 01:56:22</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>to_do_task</sys_name>
+            <sys_package display_value="INCATech Help Desk Portal" source="x_555051_incatec_0">8daaf0272fcb01107cd2d0e62799b688</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="INCATech Help Desk Portal">8daaf0272fcb01107cd2d0e62799b688</sys_scope>
+            <sys_update_name>sys_choice_x_555051_incatec_0_inca_incident_task_to_do_task</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-05 01:56:22</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>true</inactive>
+            <label>Checkin Signed Equipment form into IT Sharepoint Library</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-05 01:56:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-05 19:14:28</sys_updated_on>
+            <value>checkin signed equipment form into it sharepoint library</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>true</inactive>
+            <label>Create an Employee Profile</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-05 01:56:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-05 17:59:52</sys_updated_on>
+            <value>create an employee profile</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Create an Asset Management profile</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-05 17:59:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-05 17:59:52</sys_updated_on>
+            <value>create_asset_management_profile</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>true</inactive>
+            <label>Send The Equipment for to the asset owner</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-05 01:56:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-05 19:17:21</sys_updated_on>
+            <value>send the equipment for to the asset owner</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Check Out any Assigned Assets</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-05 01:56:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-05 01:56:22</sys_updated_on>
+            <value>check out any assigned assets</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Assign a Deskphone</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-05 01:56:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-05 01:56:22</sys_updated_on>
+            <value>assign a deskphone</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Assign a Laptop</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-05 01:56:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-05 01:56:22</sys_updated_on>
+            <value>assign a laptop</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Assign a Datawatch FOB</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-05 01:56:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-05 01:56:22</sys_updated_on>
+            <value>assign a datawatch fob</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Send The Equipment form to the asset owner</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-05 19:17:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-05 19:17:21</sys_updated_on>
+            <value>send_equipment_asset_owner</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Checkin Signed Equipment form into Sharepoint</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-05 19:14:28</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-05 19:14:28</sys_updated_on>
+            <value>checkin_signed_equipment_sharepoint</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Assets Return</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-06 10:05:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-06 10:05:46</sys_updated_on>
+            <value>assets_return</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Return FOB</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-06 10:09:43</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-06 10:09:43</sys_updated_on>
+            <value>return_fob</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Update Asset Management</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>9</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-06 10:15:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-06 10:15:56</sys_updated_on>
+            <value>update_asset_management</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Disable VOIP account</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-06 10:15:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-06 10:15:56</sys_updated_on>
+            <value>disable_voip_account</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Reset Laptop to OEM Image</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>11</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-06 10:15:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-06 10:15:56</sys_updated_on>
+            <value>reset_laptop</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Close Offboarding Tasks</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>12</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-06 10:15:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-06 10:15:56</sys_updated_on>
+            <value>close_offboarding_tasks</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>to_do_task</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Notify O365 Admin</label>
+            <language>en</language>
+            <name>x_555051_incatec_0_inca_incident_task</name>
+            <sequence>13</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2022-06-06 10:15:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2022-06-06 10:15:56</sys_updated_on>
+            <value>notify_o365_admin</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>
